@@ -1176,6 +1176,7 @@ html:not(.js) .site-header .btn-primary {
   /* スマホは縦長に切り抜かれるので、手前の珈琲カップが画面に入る位置に合わせる */
   .flow { background-position: 0 0, 47% 50%; }
 }
+#flow-title .nw { white-space: nowrap; } /* 「あなたの／お店に。」と切れないように */
 .steps { display: grid; gap: 4px; }
 .steps li {
   display: flex;
