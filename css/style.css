@@ -1251,12 +1251,31 @@ html:not(.js) .site-header .btn-primary {
   .about { align-items: start; }
   .about-photo { position: sticky; top: calc(var(--header-height) + 24px); }
 }
-/* これまでにつくったページ：料金の「ページの違い」と同じスマホ枠を2つ並べる。スマホでも横に2つ */
+/* これまでにつくったページ：料金の「ページの違い」と同じスマホ枠を3つ並べる。
+   スマホで3つが入りきらないときは、横にスワイプして見る */
 .made-pages { margin: 2em 0; }
 .made-pages-title { margin-bottom: 16px !important; color: var(--text-sub); font-size: .875rem; font-weight: 500; }
-.made-pages-list { display: grid; grid-template-columns: repeat(2, minmax(0, 200px)); gap: 20px; }
+.made-pages-list { display: grid; grid-template-columns: repeat(3, minmax(0, 200px)); gap: 20px; }
+@media (max-width: 767px) {
+  .made-pages-list {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 42%;
+    gap: 16px;
+    margin-right: calc(-1 * var(--gutter));
+    padding-right: var(--gutter);
+    padding-bottom: 8px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+  .made-pages .page-card { scroll-snap-align: start; }
+}
 .made-pages .page-card { justify-items: start; text-align: left; gap: 12px; }
 .made-pages .page-shot { width: 100%; height: auto; aspect-ratio: 1 / 2; }
+a.page-shot { cursor: pointer; text-align: center; }
+/* バディライズのお客さんの札（料金の「最初の5人限定」と同じ、オレンジの枠線・紺の文字） */
+.made-pages .made-tag { justify-self: start; margin: 0 0 6px !important; color: var(--navy) !important; font-size: .6875rem; }
 .made-pages .page-name { font-size: .9375rem; line-height: 1.6; }
 .made-pages .page-name span { display: block; }
 .signature {

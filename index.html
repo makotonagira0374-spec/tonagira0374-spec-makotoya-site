@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap">
   <!-- ?v= は版の番号。CSS・JSを変えたら日付を書き換える（古いキャッシュで表示が崩れないように。README「公開」参照） -->
-  <link rel="stylesheet" href="/css/style.css?v=20261207">
+  <link rel="stylesheet" href="/css/style.css?v=20261207b">
   <script>document.documentElement.classList.add('js');</script>
   <!-- Googleアナリティクス（人力車 誠屋と同じプロパティ「makotoya」。README「アクセス解析」参照）。
        手元の確認（localhost）では計測しない -->
@@ -46,7 +46,7 @@
       gtag('config', 'G-V1L4QYSHG1');
     }
   </script>
-  <script src="/js/main.js?v=20261207" defer></script>
+  <script src="/js/main.js?v=20261207b" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">本文へスキップ</a>
@@ -538,10 +538,18 @@
           <p>2025年から、貝塚市の水間門前町で「地域活性化人材」として活動しています。その中で人力車「誠屋」をはじめ、そのホームページを自分でつくりました。やがて、地域のボードゲーム会「サットフラット」のページもつくるようになりました。</p>
 
           <!-- これまでにつくったページ：料金の「ページの違い」と同じスマホ枠。クリックで全体を拡大（js/main.js の .page-shot）。
-               画像は tools/shoot-sample.mjs が公開中のページを撮って作る（height も自動で書き換わる）。元のページへのリンクは付けない -->
+               画像は tools/shoot-sample.mjs が公開中のページを撮って作る（height も自動で書き換わる）。元のページへのリンクは付けない。
+               ただし、バディライズのお客さんのページ（先頭）だけは「全体を見る」でそのサイトを新しいタブで開く -->
           <div class="made-pages">
             <p class="made-pages-title">これまでにつくったページ</p>
             <div class="made-pages-list">
+              <figure class="page-card">
+                <a class="page-shot" href="https://ryutaro-movie.com/" target="_blank" rel="noopener" aria-label="谷口龍太朗さんのホームページを新しいタブで開く">
+                  <img src="/images/works/ryutaro-movie.webp" width="390" height="7720" loading="lazy" alt="動画クリエイター 谷口龍太朗さんのホームページ（スマホ表示）">
+                  <span class="page-shot-hint" aria-hidden="true">全体を見る</span>
+                </a>
+                <figcaption><p class="page-tag made-tag">バディライズ 1人目</p><p class="page-name">谷口龍太朗<span>（動画クリエイター）</span></p></figcaption>
+              </figure>
               <figure class="page-card">
                 <button class="page-shot" type="button" aria-label="ふたり旅フィルムの全体を拡大して見る">
                   <img src="/images/works/movie.webp" width="390" height="6983" loading="lazy" alt="人力車 誠屋「ふたり旅フィルム」のページ（スマホ表示）の全体">

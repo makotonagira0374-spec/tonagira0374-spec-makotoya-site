@@ -20,7 +20,8 @@ var SEATS = { total: 5, left: null };
   var body = box.querySelector('.shot-viewer-body');
   var img = box.querySelector('img');
   var opener;
-  document.querySelectorAll('.page-shot').forEach(function (btn) {
+  // リンク（a.page-shot）は拡大せず、そのままサイトを開く
+  document.querySelectorAll('button.page-shot').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var src = btn.querySelector('img');
       img.src = src.currentSrc || src.src;
