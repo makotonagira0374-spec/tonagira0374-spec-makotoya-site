@@ -105,6 +105,23 @@ var SEATS = { total: 5, left: null };
       var names = Array.prototype.filter.call(section.classList, function (c) { return c !== 'section'; });
       where = section.id || names[0] || section.tagName.toLowerCase();
     }
+    // LINEへのリンク（line.me・lin.ee）：「line_consult_click」を送る。
+    // ページ全体で1か所だけ見張っているので、LINEボタンを増やしても自動で数えられる。
+    // link_location は、リンクに data-line-location があればそれ、なければセクションの id、
+    // それもなければ header・footer、またはセクションの最初のクラス名（hero・flow など）。
+    // 送るだけで、LINEへ移る動きは止めない（preventDefault しない）
+    if (/^https?:\/\/([^\/]+\.)?(line\.me|lin\.ee)(\/|$)/.test(a.href)) {
+      var loc = a.getAttribute('data-line-location');
+      if (!loc && section) {
+        var tag = section.tagName.toLowerCase();
+        loc = section.id || (tag === 'header' || tag === 'footer' ? tag : '') || where;
+      }
+      gtag('event', 'line_consult_click', {
+        link_location: loc || 'other',
+        link_url: a.href,
+        transport_type: 'beacon'
+      });
+    }
     if (href.indexOf('line.me') !== -1 || href.indexOf('instagram.com') !== -1) {
       gtag('event', 'contact_click', {
         channel: href.indexOf('line.me') !== -1 ? 'line' : 'instagram',
