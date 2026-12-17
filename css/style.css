@@ -829,8 +829,10 @@ html:not(.js) .site-header .btn-primary {
 .samples-card-phone img { display: block; width: 100%; height: auto; }
 .samples-card a:hover .samples-card-phone { transform: translateY(-4px); }
 @media (prefers-reduced-motion: reduce) { .samples-card-phone { transition: none; } }
-.samples-card-kind { color: var(--text-sub); font-size: .6875rem; line-height: 1.6; letter-spacing: 0; }
-.samples-card-name { margin-top: 2px; font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; line-height: 1.5; letter-spacing: .08em; }
+/* 1行目（大きく・太く）＝短い職業名（.samples-card-name）、2行目（小さく）＝名前｜くわしい職業（.samples-card-kind）。
+   広告から来た人が「自分の仕事」をすぐ見つけられるように、職業を大きくする。1行目は折り返さない */
+.samples-card-name { font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; line-height: 1.5; letter-spacing: .08em; white-space: nowrap; }
+.samples-card-kind { margin-top: 2px; color: var(--text-sub); font-size: .6875rem; line-height: 1.6; letter-spacing: 0; }
 .samples-card-text { margin-top: 8px; font-size: .875rem; line-height: 1.8; word-break: keep-all; }
 .samples-card-more {
   display: inline-flex;
