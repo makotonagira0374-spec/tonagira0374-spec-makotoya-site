@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap">
   <!-- ?v= は版の番号。CSS・JSを変えたら日付を書き換える（古いキャッシュで表示が崩れないように。README「公開」参照） -->
-  <link rel="stylesheet" href="/css/style.css?v=20261212">
+  <link rel="stylesheet" href="/css/style.css?v=20261217">
   <script>document.documentElement.classList.add('js');</script>
   <!-- Googleアナリティクス（人力車 誠屋と同じプロパティ「makotoya」。README「アクセス解析」参照）。
        手元の確認（localhost）では計測しない -->
@@ -46,7 +46,7 @@
       gtag('config', 'G-V1L4QYSHG1');
     }
   </script>
-  <script src="/js/main.js?v=20261212" defer></script>
+  <script src="/js/main.js?v=20261217" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">本文へスキップ</a>
@@ -293,7 +293,7 @@
               <tbody>
                 <tr>
                   <th scope="row">制作費</th>
-                  <td class="is-buddy">3万円</td>
+                  <td class="is-buddy">2万円<small>最初の5人</small></td>
                   <td>0円〜</td>
                   <td>ツール代＋手間</td>
                   <td>30〜<br>100万円</td>
@@ -307,7 +307,7 @@
                 </tr>
                 <tr>
                   <th scope="row">3年合計</th>
-                  <td class="is-buddy">約14万円<small>毎月更新時</small></td>
+                  <td class="is-buddy">約13万円<small>毎月更新時</small></td>
                   <td>約35万円</td>
                   <td>ツール代</td>
                   <td>100万円〜</td>
@@ -427,6 +427,7 @@
               <ul class="notes">
                 <li>ページ追加：写真10枚まで・確認2回は、1ページ目と同じです。</li>
                 <li>独自ドメイン代は、Xserverドメインで「.com」を取得した場合の更新料金の目安です。ドメインの種類によって変わります。</li>
+                <li>お支払いは、できあがりを確認して公開を決めたときに一度だけです（現金・銀行振込・PayPay・クレジットカード）。</li>
                 <li>価格はすべて税込です。</li>
               </ul>
             </div>
@@ -446,8 +447,16 @@
             <li>
               <span class="step-num" aria-hidden="true">01</span>
               <div>
-                <h3 class="step-title">話す・選ぶ<span class="step-time">（2時間）</span></h3>
+                <h3 class="step-title">LINEで相談<span class="step-time">（無料）</span></h3>
+                <p>お名前・お仕事・InstagramのURLを送るだけ。</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num" aria-hidden="true">02</span>
+              <div>
+                <h3 class="step-title">話す・選ぶ<span class="step-time">（2時間・無料）</span></h3>
                 <p>あなたのInstagramを一緒に眺めながら、強みと伝えたいことを言葉にし、載せる写真を選びます。足りない写真は、誠屋がその場でスマホで撮影します。ドメインの手続きも、ここで一緒に済ませます。</p>
+                <p class="step-pay">ドメイン代だけは実費です<span class="nw">（年1,700円程度・</span><span class="nw">ご自身のカードでお支払い）</span></p>
                 <!-- 対面でお伺いできるエリア（地域名は検索にも効く） -->
                 <div class="step-area">
                   <h4 class="step-area-title">対面でお伺いできるエリア</h4>
@@ -457,21 +466,34 @@
               </div>
             </li>
             <li>
-              <span class="step-num" aria-hidden="true">02</span>
+              <span class="step-num" aria-hidden="true">03</span>
               <div>
                 <h3 class="step-title">つくる<span class="step-time">（最短1週間）</span></h3>
                 <p>途中で2回、LINEで確認してもらいながら仕上げます。</p>
               </div>
             </li>
             <li>
-              <span class="step-num" aria-hidden="true">03</span>
+              <span class="step-num" aria-hidden="true">04</span>
               <div>
-                <h3 class="step-title">公開</h3>
-                <p>あなたのお店が、開きます。</p>
+                <h3 class="step-title">確認する</h3>
+                <p>できあがりを見て、「これで公開したい」と思えたら、ここではじめてお支払いです。納得できなければ、お支払いも公開もしなくて大丈夫です。</p>
+                <!-- お支払い方法。クレジットカードは決済サービス経由（カード情報は誠屋に届かない） -->
+                <div class="step-area">
+                  <h4 class="step-area-title">お支払い方法</h4>
+                  <p>現金・銀行振込・PayPay・クレジットカード</p>
+                  <p class="step-area-note">クレジットカードは、決済サービスを通じてお支払いいただきます。カード情報は誠屋に届きません。</p>
+                </div>
               </div>
             </li>
             <li>
-              <span class="step-num" aria-hidden="true">04</span>
+              <span class="step-num" aria-hidden="true">05</span>
+              <div>
+                <h3 class="step-title">公開</h3>
+                <p>お支払いを確かめてから、あなたのお店が開きます。</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num" aria-hidden="true">06</span>
               <div>
                 <h3 class="step-title">育てる</h3>
                 <p>公開した日が、はじまり。更新はLINEで送るだけ。時間が経つほど、味が出るお店に。</p>

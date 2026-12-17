@@ -1,0 +1,44 @@
+/* サンプルHP共通：上の帯に足した相談の入口（「あなたの強みを、言葉にするところから。」＋LINEのボタン）
+   色は各サンプルの帯の文字色（currentColor）をそのまま使い、枠線だけの控えめなボタンにする。
+   帯の高さは各サンプルの JS が測っているので、ここで高さが変わってもヘッダーとは重ならない */
+.sample-band .band-cta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2px .7em;
+  margin-left: 1.4em;
+  vertical-align: middle;
+}
+.sample-band .band-cta-btn {
+  margin-left: 0;
+  padding: 0 .9em;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  color: inherit;
+  font-weight: 700;
+  line-height: 1.7;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity .2s;
+}
+.sample-band .band-cta-btn:hover { opacity: .7; }
+.sample-band .band-cta-btn:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+/* スマホ：1行下にまとめて、真ん中にそろえる。
+   帯が高くなりすぎないよう、言葉とボタンを1行に収める（字を少し小さく・字間なし・左右の余白を少し使う）。
+   320px ほどの狭い画面では2行に折り返す */
+@media (max-width: 767px) {
+  .sample-band .band-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px .45em;
+    margin: 2px -8px 1px;
+    font-size: .59375rem;
+    font-weight: 400;
+    letter-spacing: 0;
+  }
+  .sample-band .band-cta-btn { padding: 0 .6em; line-height: 1.6; }
+}
+@media (max-width: 374px) {
+  .sample-band .band-cta { font-size: .5625rem; }
+}

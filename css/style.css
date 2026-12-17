@@ -1204,6 +1204,9 @@ html:not(.js) .site-header .btn-primary {
 .step-area-title { font-size: .875rem; font-weight: 700; line-height: 1.7; letter-spacing: .04em; }
 .step-area p { font-size: .875rem; line-height: 1.8; }
 .step-area .step-area-note { color: #46597A; font-size: .8125rem; }
+/* 02 のドメイン代（実費）の一言：本文より少し小さく */
+.flow .step-pay { margin-top: 8px !important; color: #46597A; font-size: .875rem; line-height: 1.8; }
+.flow .step-pay .nw { white-space: nowrap; }
 .step-time { margin-left: .3em; color: var(--text-sub); font-size: .875rem; font-weight: 500; }
 .flow-action { margin-top: 32px; }
 .flow-action .btn { gap: 10px; border-radius: 999px; }
